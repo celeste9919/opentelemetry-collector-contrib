@@ -1,4 +1,4 @@
-ARG MONGO_VERSION=7.0
+ARG MONGO_VERSION=7.0@sha256:be3d6353f3ea3fd3d22e016d19da20fcd6937eda0739eb6d2aeed335baa60f90
 FROM mongo:${MONGO_VERSION}
 
 COPY scripts/setup_top_query.sh /setup_top_query.sh

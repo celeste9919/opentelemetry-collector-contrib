@@ -1,4 +1,4 @@
-FROM mongo:7.0
+FROM mongo:7.0@sha256:be3d6353f3ea3fd3d22e016d19da20fcd6937eda0739eb6d2aeed335baa60f90
 
 COPY scripts/setup.sh /setup.sh
 RUN chmod +x /setup.sh
